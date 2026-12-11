@@ -11,6 +11,10 @@ Files referenced:
 Breakpoints are the ones already used in the live stylesheet: phone (< 700px), tablet (700px+), desktop (1024px+),
 and short desktop (1024px+ and ≤ 1000px tall).
 
+**Not part of the page:** `middleware.ts`, `app/risk-reversal/` and `report/` host a separate, password-protected
+offer report at katwins.com/risk-reversal (preview hosting only, like the root redirect in `next.config.ts`). Leave
+them out when moving the mouse page into the live app.
+
 ---
 
 ## 1. Page structure
